@@ -1,0 +1,14 @@
+# Credenciais e Dados
+.env
+variables.py
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+tempCodeRunnerFile.py
+
+# Drivers e Sistema
+*.exe
+.DS_Store
