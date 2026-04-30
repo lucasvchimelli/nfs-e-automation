@@ -24,7 +24,7 @@ Siga os comandos abaixo no seu terminal para preparar o ambiente:
 
 ```bash
 # Clonar o repositório
-git clone [https://github.com/lucasvchimelli/nfs-e-automation.git](https://github.com/lucasvchimelli/nfs-e-automation.git)
+git clone https://github.com/lucasvchimelli/nfs-e-automation.git
 cd nfs-e-automation
 
 # Criar e ativar ambiente virtual (isolamento de dependências)

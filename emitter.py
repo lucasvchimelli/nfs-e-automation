@@ -59,11 +59,11 @@ button_search_cnpj = driver.find_element(By.ID, 'btn_Tomador_Inscricao_pesquisar
 button_search_cnpj.click()
 
 if TAKER_PHONE is not None:
-    number_of_taker = driver.find_element(By.ID, 'Tomador.Telefone')
+    number_of_taker = driver.find_element(By.ID, 'Tomador_Telefone')
     number_of_taker.send_keys(TAKER_PHONE)
 
 if TAKER_EMAIL is not None:
-    number_of_taker = driver.find_element(By.ID, 'Tomador.Email')
+    number_of_taker = driver.find_element(By.ID, 'Tomador_Email')
     number_of_taker.send_keys(TAKER_EMAIL)
 
 # Botão avançar
